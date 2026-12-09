@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "A1679 VS Jlab Clip",
+    "background": "对比体验A1679和 Jlab Clip",
+    "date": "20260915",
+    "stage": "CNC样机阶段",
+    "analysisHint": "佩戴舒适度需要分析分数分布、平均数、众数"
+  },
+  "pages": [
+    {
+      "pageId": "page1",
+      "questions": [
+        {
+          "qid": "q1",
+          "title": "姓名",
+          "type": "input",
+          "placeholder": ""
+        },
+        {
+          "qid": "q2",
+          "title": "A1679佩戴舒适度主观评分",
+          "type": "score",
+          "note": "分数越高越舒适",
+          "min": 1,
+          "max": 5,
+          "decimalPlace": 1
+        },
+        {
+          "qid": "q3",
+          "title": "JLAB CLIP佩戴舒适度主观评分",
+          "type": "score",
+          "note": "分数越高越舒适",
+          "min": 1,
+          "max": 5,
+          "decimalPlace": 1
+        }
+      ]
+    },
+    {
+      "pageId": "page2",
+      "questions": [
+        {
+          "qid": "q4",
+          "title": "A1679夹持力感受主观评分",
+          "type": "score",
+          "note": "夹持力适中为3分",
+          "min": 1,
+          "max": 5,
+          "decimalPlace": 1
+        },
+        {
+          "qid": "q5",
+          "title": "JLAB CLIP夹持力感受主观评分",
+          "type": "score",
+          "note": "夹持力适中为3分",
+          "min": 1,
+          "max": 5,
+          "decimalPlace": 1
+        }
+      ]
+    },
+    {
+      "pageId": "page3",
+      "questions": [
+        {
+          "qid": "q6",
+          "title": "A1679佩戴稳固度主观评分",
+          "type": "score",
+          "note": "分数越高越稳固",
+          "min": 1,
+          "max": 5,
+          "decimalPlace": 1
+        },
+        {
+          "qid": "q7",
+          "title": "JLAB CLIP佩戴稳固度主观评分",
+          "type": "score",
+          "note": "分数越高越稳固",
+          "min": 1,
+          "max": 5,
+          "decimalPlace": 1
+        }
+      ]
+    },
+    {
+      "pageId": "page4",
+      "questions": [
+        {
+          "qid": "q8",
+          "title": "A1679动态佩戴评价",
+          "type": "textarea",
+          "note": "无异常则不填写"
+        },
+        {
+          "qid": "q9",
+          "title": "JLAB CLIP动态佩戴评价",
+          "type": "textarea",
+          "note": "无异常则不填写"
+        },
+        {
+          "qid": "q10",
+          "title": "佩戴反馈",
+          "type": "textarea"
+        }
+      ]
+    }
+  ]
+}
